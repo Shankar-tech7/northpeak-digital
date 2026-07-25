@@ -50,6 +50,6 @@ src/
 
 ## 👨‍💻 Author
 
-**Shankar**
+**Poorna Sankar Kandukuri**
 - GitHub: https://github.com/Shankar-tech7
 - LinkedIn: https://www.linkedin.com/in/poorna-sankar-kandukuri-487a9532a/
