@@ -46,7 +46,9 @@ src/
  └── main.jsx
 ```
 
-## 👨‍💻 Author
+## 🤖 AI Usage
+
+AI tools were used to review accessibility, improve semantic HTML, refine the README and project documentation, suggest responsive design improvements, and identify performance optimizations based on Lighthouse recommendations. All design decisions, implementation, customization, testing, debugging, and deployment were completed and verified by me.
 
 ## 👨‍💻 Author
 
