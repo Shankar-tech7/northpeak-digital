@@ -48,4 +48,8 @@ src/
 
 ## 👨‍💻 Author
 
-Your Name
+## 👨‍💻 Author
+
+**Shankar**
+- GitHub: https://github.com/Shankar-tech7
+- LinkedIn: https://www.linkedin.com/in/poorna-sankar-kandukuri-487a9532a/
