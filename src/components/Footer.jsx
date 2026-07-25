@@ -67,7 +67,7 @@ function Footer() {
           <a
             href="https://digitalheroesco.com"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             Digital Heroes Training Task
           </a>
